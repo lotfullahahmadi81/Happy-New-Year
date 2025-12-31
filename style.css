@@ -1,0 +1,108 @@
+      body {
+        font-family: arial;
+        height: 100vh;
+        width: 100vw;
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        overflow-y: hidden;
+        overflow-x: hidden;
+        background: linear-gradient(250deg, rgb(16, 83, 138), rgb(21, 34, 44));
+      }
+      .container-flued {
+        display: flex;
+        justify-content: center;
+      }
+      .container {
+        text-align: center;
+        margin-left: 22px;
+        margin-right: 22px;
+      }
+      .line {
+        height: 150px;
+        width: 5px;
+        background: linear-gradient(90deg, rgb(85, 68, 68), rgb(255, 255, 255));
+        animation: boxGlow 3s alternate infinite, top 1500ms alternate infinite;
+      }
+      .ball13 {
+        height: 80px;
+        width: 80px;
+        background: radial-gradient(rgb(255, 153, 0), rgb(110, 110, 110));
+        margin-left: -35px;
+        border-radius: 100%;
+        animation: boxGlow 3s alternate infinite, top 2s alternate infinite;
+      }
+      .ball24 {
+        height: 80px;
+        width: 80px;
+        margin-top: -40px;
+        background: radial-gradient(rgb(110, 110, 110), rgb(255, 0, 0));
+        margin-left: -35px;
+        border-radius: 100%;
+        animation: boxGlow 3s alternate infinite, top 1500ms alternate infinite;
+      }
+      @keyframes boxGlow {
+        from {
+          box-shadow: 0 0 10px 2px rgb(36, 11, 150);
+        }
+        to {
+          box-shadow: 0 0 10px 2px rgb(131, 108, 108);
+        }
+      }
+      @keyframes top {
+        from {
+          transform: translateY(0px);
+        }
+        to {
+          transform: translateY(-20px);
+        }
+      }
+      .newYear {
+        width: 100vw;
+        height: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .newYear h1 {
+        padding: 20px 60px;
+        margin-top: -50px;
+        border-radius: 12px;
+        color: #fff;
+        font-size: 70px;
+      }
+      .newYear h3 {
+        background: linear-gradient(90deg, rgb(0, 18, 97), rgb(5, 3, 32));
+        padding: 20px 60px;
+        border-radius: 12px;
+        font-size: 40px;
+        color: #fff;
+        animation: boxGlow 3s alternate infinite;
+      }
+      .span1 {
+        color: orange;
+      }
+      .span2 {
+        color: lightcoral;
+      }
+      .span3 {
+        color: greenyellow;
+      }
+      .span4 {
+        color: rgb(2, 255, 2);
+        font-weight: bold;
+        font-size: 125px;
+        vertical-align: -20px;
+        animation: textGlow 2s alternate infinite;
+      }
+      @keyframes textGlow {
+        from {
+          text-shadow: 0px 0px 20px red;
+          color: rgb(2, 255, 2);
+        }
+        to {
+          text-shadow: 0 0 20px rgb(2, 255, 2);
+          color: red;
+        }
+      }
